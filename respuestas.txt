@@ -1,0 +1,8 @@
+
+3 main
+
+
+En la linea 25 había String[] listadoPakemon = {"Staryu", "Mew", "Pikachu", "Charmander", "Lapras", "Gyarados"};
+
+
+

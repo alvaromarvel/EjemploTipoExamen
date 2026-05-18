@@ -5,17 +5,25 @@
 package entornos3t2;
 
 /**
+ * Esta clase identifica a los objetos de tipo Pokemon
  *
- * @author PACO
+ * @author Alvaro
+ * @version Revision inicial examen
  */
 public class Pakemon {
 
+    /**
+     *
+     * nombre del jugador, se pide al crear el juego
+     */
     private String nombreJugador; //nombre del jugador, se pide al crear el juego
-    private boolean juegoPasado; //indica si se ha pasado el juego o aún no
+    private boolean juegoPasado;
+    /*
+    *indica si se ha pasado el juego o aún no
+     */
     private int pakemonCapturados; //indica los pakemon que tiene el jugador en su poder
     private int pakeballs; //disponibles para capturar pakemons
 
-    
     public Pakemon(String nombreIn) {
         if (nombreIn.equals("")) {
             this.nombreJugador = "Vago/a";
@@ -26,7 +34,11 @@ public class Pakemon {
         this.pakemonCapturados = 0;
     }
 
-    
+    /**
+     *
+     * @param Pakemon es el pokemon god
+     */
+
     public boolean capturarPakemon(String nombrePakemon) {
         if (this.pakeballs == 0) {
             System.out.println("No se puede capturar");
@@ -42,6 +54,9 @@ public class Pakemon {
         }
     }
 
+    /**
+     * Coge pokeball para poder usar
+     */
     public void cogerPakeball() {
         this.pakeballs++;
         System.out.println("Se ha encontrado una Pakeball");
